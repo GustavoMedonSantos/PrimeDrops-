@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang=\"pt-PT\">
+<head>
+  <meta charset=\"utf-8\">
+  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
+  <title>PrimeDrops — Loja de Tendências</title>
+  <meta name=\"description\" content=\"PrimeDrops: produtos em tendência, envio direto do fornecedor, sem stock próprio.\">
+  <link rel=\"stylesheet\" href=\"assets/css/styles.css\">
+</head>
+<body>
+  <header class=\"topbar\">
+    <div class=\"container brand\">
+      <img src=\"assets/img/logo-primedrops.png\" alt=\"PrimeDrops\"/>
+      <h1 class=\"logo\">PrimeDrops</h1>
+      <nav style=\"margin-left:auto\">
+        <a href=\"#catalogo\">Catálogo</a>
+        <a href=\"policies/envios.html\">Envios</a>
+        <a href=\"policies/devolucoes.html\">Devoluções</a>
+        <a href=\"policies/privacidade.html\">Privacidade</a>
+        <a href=\"#contacto\">Contacto</a>
+        <button id=\"cartBtn\" aria-label=\"Abrir carrinho\">🛒 <span id=\"cartCount\">0</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class=\"container\">
+    <section class=\"hero\">
+      <div class=\"banner\">
+        <h2>Bem-vindo à PrimeDrops</h2>
+        <p>Produtos de tendência, curadoria inteligente e prazos de envio transparentes.</p>
+      </div>
+    </section>
+
+    <section id=\"catalogo\" class=\"grid\"></section>
+
+    <section id=\"contacto\" class=\"contact\">
+      <h3>Fala connosco</h3>
+      <form id=\"contactForm\">
+        <label>Nome<input name=\"name\" required></label>
+        <label>E-mail<input name=\"email\" type=\"email\" required></label>
+        <label>Mensagem<textarea name=\"message\" required></textarea></label>
+        <button type=\"submit\">Enviar</button>
+      </form>
+      <p class=\"note\">* Responderemos em 24-48h úteis.</p>
+    </section>
+  </main>
+
+  <div id=\"cartPanel\" class=\"cart hidden\" aria-hidden=\"true\">
+    <div class=\"cart-header\">
+      <h3>Seu carrinho</h3>
+      <button id=\"closeCart\">✖</button>
+    </div>
+    <ul id=\"cartItems\"></ul>
+    <div class=\"cart-footer\">
+      <div>Total: <span id=\"cartTotal\">€0,00</span></div>
+      <button id=\"checkoutBtn\">Finalizar compra</button>
+      <p class=\"fineprint\">Checkout de demonstração. Integre Stripe ou PayPal para pagamentos reais.</p>
+    </div>
+  </div>
+
+  <footer class=\"footer\">
+    <div class=\"container\">
+      <small>© <span id=\"year\"></span> PrimeDrops — Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <script src=\"assets/js/products.js\"></script>
+  <script src=\"assets/js/app.js\"></script>
+</body>
+</html>
